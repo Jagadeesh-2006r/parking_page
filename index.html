@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STATUE – The Art of Divinity | Coming Soon</title>
+
+  <!-- Google Fonts: Cinzel & Cormorant Garamond for luxury serif typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Cinzel', 'serif'],
+            serifBody: ['Cormorant Garamond', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            charcoal: '#0f0c0a',
+            chocolate: '#1e140d',
+            sandstone: '#e6c281',
+            bronze: '#b4823e',
+            cream: '#f5ebd6',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html, body {
+  height: 100%;
+  overflow: hidden; /* Fits everything on one desktop screen */
+}
+
+.temple-hero {
+  background-image: url('temple-bg.jpg') !important; /* Full brightness */
+  background-size: 100% 100% !important;             /* Fits desktop screen */
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Shrinks the entire centered content block at once */
+.temple-hero section {
+  transform: scale(0.75);
+  transform-origin: center;
+}
+    .gold-gradient-text {
+      background: linear-gradient(180deg, #fae2ad 0%, #dfb062 52%, #a6712c 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 4px 18px rgba(0, 0, 0, 0.75));
+    }
+
+    /* Glowing horizontal gold divider */
+    .gold-glow-divider {
+      height: 1px;
+      background: linear-gradient(
+        90deg,
+        rgba(180, 130, 62, 0) 0%,
+        rgba(230, 194, 129, 0.85) 50%,
+        rgba(180, 130, 62, 0) 100%
+      );
+      box-shadow: 0 0 18px 2px rgba(230, 178, 92, 0.45);
+    }
+
+    /* Ornate antique-gold contact frame */
+    .contact-pill {
+      background: rgba(18, 13, 9, 0.78);
+      border: 1px solid rgba(212, 165, 92, 0.65);
+      box-shadow:
+        inset 0 0 0 3px rgba(18, 13, 9, 0.85),
+        inset 0 0 0 4px rgba(212, 165, 92, 0.35),
+        0 8px 28px rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(8px);
+    }
+
+    /* Subtle floating golden particles */
+    .particle {
+      position: absolute;
+      border-radius: 9999px;
+      background: radial-gradient(circle, #ffe4a3 0%, rgba(230, 178, 92, 0) 70%);
+      opacity: 0.45;
+      pointer-events: none;
+      animation: floatUp 9s ease-in-out infinite;
+    }
+
+    @keyframes floatUp {
+      0%, 100% {
+        transform: translateY(0) scale(1);
+        opacity: 0.25;
+      }
+      50% {
+        transform: translateY(-18px) scale(1.15);
+        opacity: 0.65;
+      }
+    }
+  </style>
+</head>
+<body class="bg-charcoal text-cream antialiased selection:bg-bronze/40 selection:text-cream">
+  <main class="temple-hero relative min-h-screen w-full overflow-hidden flex flex-col items-center justify-center px-6 py-12 sm:py-16">
+    <!-- Subtle Ambient Golden Particles -->
+    <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+      <span class="particle w-1.5 h-1.5 top-[18%] left-[36%]" style="animation-delay: 0s;"></span>
+      <span class="particle w-1 h-1 top-[28%] left-[62%]" style="animation-delay: 2s;"></span>
+      <span class="particle w-2 h-2 top-[42%] left-[32%]" style="animation-delay: 4s;"></span>
+      <span class="particle w-1.5 h-1.5 top-[50%] left-[68%]" style="animation-delay: 1.5s;"></span>
+      <span class="particle w-1 h-1 top-[22%] left-[52%]" style="animation-delay: 3.2s;"></span>
+    </div>
+
+    <!-- Centered Content Stack -->
+    <section class="relative z-10 w-full max-w-2xl mx-auto flex flex-col items-center text-center">
+      <!-- Original STATUE Logo -->
+      <div class="mb-4 sm:mb-5">
+        <img
+          src="statue-logo.png"
+          alt="STATUE – The Art of Divinity"
+          class="w-36 sm:w-44 md:w-48 h-auto mx-auto drop-shadow-[0_12px_28px_rgba(0,0,0,0.85)]"
+        />
+      </div>
+
+      <!-- Brand Tagline -->
+      <p class="font-display text-xs sm:text-sm md:text-base tracking-[0.34em] text-cream/95 uppercase mb-4">
+        THE ART OF DIVINITY
+      </p>
+
+      <!-- Lotus Divider -->
+      <div class="flex items-center justify-center gap-4 w-56 sm:w-64 mb-7 sm:mb-8">
+        <span class="h-px flex-1 bg-gradient-to-r from-transparent to-sandstone/70"></span>
+        <svg class="w-6 h-6 text-sandstone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 3c-1.8 3.2-2.4 6.2-1.8 9.2C8.4 10.6 6.2 9.8 4 10c1.4 2.7 3.5 4.8 6.4 5.7-.9.6-2 1-3.4 1.1 1.6 1.5 3.4 2.2 5 2.2s3.4-.7 5-2.2c-1.4-.1-2.5-.5-3.4-1.1 2.9-.9 5-3 6.4-5.7-2.2-.2-4.4.6-6.2 2.2.6-3 0-6-1.8-9.2z" />
+        </svg>
+        <span class="h-px flex-1 bg-gradient-to-l from-transparent to-sandstone/70"></span>
+      </div>
+
+      <!-- Main Coming Soon Headline -->
+      <h1 class="font-display gold-gradient-text leading-tight mb-6 sm:mb-7">
+        <span class="block text-2xl sm:text-4xl md:text-[2.75rem] tracking-[0.06em] font-medium mb-1">
+          Something is
+        </span>
+        <span class="block text-4xl sm:text-5xl md:text-6xl tracking-[0.04em] font-semibold">
+          Coming Soon...
+        </span>
+      </h1>
+
+      <!-- Glowing Gold Horizontal Line -->
+      <div class="gold-glow-divider w-64 sm:w-80 md:w-96 mb-6 sm:mb-7"></div>
+
+      <!-- Supporting Message -->
+      <p class="font-serifBody text-lg sm:text-xl md:text-2xl text-cream/90 leading-relaxed tracking-wide max-w-lg mb-7 sm:mb-8">
+        We are working on something special for you.<br />
+        Please check back later.
+      </p>
+
+      <!-- Contact Number in Gold-Bordered Section -->
+      <a
+        href="tel:+919944506056"
+        class="contact-pill inline-flex items-center gap-3 px-7 sm:px-9 py-3 rounded-lg text-cream hover:text-sandstone transition-colors duration-200 mb-6 sm:mb-7"
+      >
+        <svg class="w-5 h-5 text-sandstone shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
+        </svg>
+        <span class="font-serifBody text-xl sm:text-2xl tracking-[0.12em] font-medium">
+          +91 9787607077
+        </span>
+      </a>
+    </br></br></br></br>    
+      <!-- Footer: STAY TUNED -->
+      <footer class="w-full max-w-md flex flex-col items-center gap-3">
+        <div class="flex items-center justify-center gap-4 w-full">
+          <span class="h-px flex-1 bg-gradient-to-r from-transparent to-sandstone/60"></span>
+          <span class="font-display text-xs sm:text-sm tracking-[0.42em] text-sandstone uppercase">
+            STAY TUNED
+          </span>
+          <span class="h-px flex-1 bg-gradient-to-l from-transparent to-sandstone/60"></span>
+        </div>
+
+        <svg class="w-5 h-5 text-sandstone/90" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 3c-1.8 3.2-2.4 6.2-1.8 9.2C8.4 10.6 6.2 9.8 4 10c1.4 2.7 3.5 4.8 6.4 5.7-.9.6-2 1-3.4 1.1 1.6 1.5 3.4 2.2 5 2.2s3.4-.7 5-2.2c-1.4-.1-2.5-.5-3.4-1.1 2.9-.9 5-3 6.4-5.7-2.2-.2-4.4.6-6.2 2.2.6-3 0-6-1.8-9.2z" />
+        </svg>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
